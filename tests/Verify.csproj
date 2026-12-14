@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>P900</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../P900.App.csproj"/>
+    <Compile Include="../P900Radio.cs" Link="P900Radio.cs"/>
+    <Compile Include="../ParameterCatalog.cs" Link="ParameterCatalog.cs"/>
+    <Compile Include="../SerialDevices.cs" Link="SerialDevices.cs"/>
+    <Compile Include="../WindowsSerial.cs" Link="WindowsSerial.cs"/>
+    <EmbeddedResource Include="../Sample.txt" Link="Sample.txt"/>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,27 @@
+p900
+900MHz Mesh Radio  Microhard Systems, Inc.
+v1.48 build 1.3846 Sep  5 2024 09:10:56
+MAC: 00:F0:49:00:C1:F4
+E1  Q0  DCD &C1  DTR &D0  Handshaking &K0  DSR &S1
+Unit Address           S105=2
+Destination Address    S140=1
+PMP Adaptive Rate      S90=0            Protocol ID            S91=0
+Operating Mode         S101=2           Serial Baud Rate       S102=0
+Wireless Link Rate     S103=0           Network Address        S104=20260325
+Hop Pattern            S106=0           Hop Zone               S180=0
+Output Power(dBm)      S108=30          Hop Interval           S109=9
+Data Format            S110=1           Packet Min Size        S111=1
+Packet Max Size        S112=256         Packet Retransmissions S113=0
+Repeat Interval        S115=3           Character Timeout      S116=10
+Roaming                S118=1           RSSI from Uplink(dBm)  S123=N/A
+Network Type           S133=0           Serial Channel Mode    S142=0
+Sleep mode             S143=0           Address Tag            S153=0
+Co-located Network     S154=0           FEC Mode               S158=7
+Serial Protocol Type   S217=0           Input Framing          S218=0
+Sync timeout           S248=512
+VSWR                   S20=N/A
+IO1 mode               S31=0            IO1 state              S41=0
+IO2 mode               S32=0            IO2 state              S42=0
+IO3 mode               S33=0            IO3 state              S43=0
+IO4 mode               S34=0            IO4 state              S44=0
+OK
